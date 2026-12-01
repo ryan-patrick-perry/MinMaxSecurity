@@ -1,0 +1,103 @@
+/* ==========================================================================
+   BASE — reset, typography, layout helpers, buttons, cards.
+   Shared by every page.
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img, svg { max-width: 100%; display: block; }
+a { color: var(--primary); text-underline-offset: 3px; }
+a:hover { color: var(--primary-strong); }
+
+h1, h2, h3 {
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 0 0 var(--space-4);
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-2xl); }
+h2 { font-size: var(--fs-xl); }
+h3 { font-size: var(--fs-lg); }
+p  { margin: 0 0 var(--space-4); }
+code { font-family: var(--font-mono); font-size: .92em; }
+
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+
+.skip-link {
+  position: absolute; left: -999px; top: 8px; z-index: 100;
+  background: var(--primary); color: var(--on-primary);
+  padding: var(--space-2) var(--space-4); border-radius: var(--radius-sm);
+}
+.skip-link:focus { left: 8px; }
+
+/* ---- Layout helpers (like WP "constrained" layout) ---- */
+.container { width: min(100% - 2.5rem, var(--content-width)); margin-inline: auto; }
+.container--narrow { width: min(100% - 2.5rem, var(--narrow-width)); margin-inline: auto; }
+
+.grid { display: grid; gap: var(--space-5); }
+.grid--2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+.grid--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+
+.muted { color: var(--text-muted); }
+
+/* ---- Section label (small kicker above a heading) ---- */
+.kicker {
+  display: inline-flex; align-items: center; gap: .45rem;
+  font-size: var(--fs-sm); font-weight: 600; color: var(--secure);
+  margin-bottom: var(--space-3);
+}
+.kicker svg { width: 16px; height: 16px; }
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  min-height: 46px; padding: 0 1.25rem;
+  font: 600 var(--fs-sm)/1 var(--font-sans);
+  border-radius: var(--radius-sm); border: 1px solid transparent;
+  text-decoration: none; cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.btn svg { width: 18px; height: 18px; }
+.btn--primary { background: var(--primary); color: var(--on-primary); }
+.btn--primary:hover { background: var(--primary-strong); color: var(--on-primary); }
+.btn--ghost { background: var(--surface); border-color: var(--border); color: var(--text); }
+.btn--ghost:hover { border-color: var(--primary); color: var(--primary); }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+
+/* ---- Card (like a WP "group" block with a border) ---- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  box-shadow: var(--shadow);
+}
+.card p:last-child { margin-bottom: 0; }
+
+/* ---- Icon chip ---- */
+.icon-chip {
+  width: 44px; height: 44px; border-radius: 10px; flex: none;
+  display: grid; place-items: center;
+  background: var(--primary-soft); color: var(--primary);
+}
+.icon-chip svg { width: 22px; height: 22px; }
+
+/* ---- Reveal-on-scroll (progressive enhancement) ---- */
+.js .reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }

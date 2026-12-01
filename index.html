@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MinMax Security — Learn Cybersecurity &amp; Break Into the Field</title>
+  <meta name="description" content="MinMax Security is a place for aspiring cybersecurity professionals to learn defensive security topics and find a clear path into the field.">
+
+  <!-- Social share preview (LinkedIn reads these) -->
+  <meta property="og:title" content="MinMax Security">
+  <meta property="og:description" content="Learn defensive security and find your path into cybersecurity.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.minmaxsecurity.com/">
+  <!-- <meta property="og:image" content="https://www.minmaxsecurity.com/assets/img/og-card.png"> -->
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2.5 4.5 7v8.2c0 7.1 4.9 12 11.5 14.3 6.6-2.3 11.5-7.2 11.5-14.3V7z' fill='%231d5fb8'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/blocks.css">
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>try{var t=localStorage.getItem("mm-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- TEMPLATE PART: header (filled by assets/js/layout.js) -->
+  <header data-part="header"></header>
+
+  <main id="main">
+
+    <!-- ================================================================
+         BLOCK: Hero
+         ================================================================ -->
+    <section class="block block--hero" aria-labelledby="hero-title">
+      <div class="container hero">
+        <div>
+          <span class="kicker"><span data-icon="shieldCheck"></span>For aspiring defenders</span>
+          <h1 id="hero-title">Learn cybersecurity. Find your way into the field.</h1>
+          <p class="hero__lead">Clear guides, practical posts and honest career advice for people starting out in security.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="guides.html">Start with the guides <span data-icon="arrow"></span></a>
+            <a class="btn btn--ghost" href="#about">What is MinMax?</a>
+          </div>
+        </div>
+
+        <!-- Illustration: defense in depth — layered rings protecting a core -->
+        <div class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 520 448">
+            <circle cx="260" cy="224" r="210" fill="var(--ill-bg)"/>
+            <circle class="pulse" cx="260" cy="224" r="200" fill="none" stroke="var(--ill-2)" stroke-width="2"/>
+            <circle cx="260" cy="224" r="168" fill="none" stroke="var(--ill-3)" stroke-width="2" stroke-dasharray="4 8"/>
+            <circle cx="260" cy="224" r="122" fill="var(--surface)" stroke="var(--ill-3)" stroke-width="2"/>
+            <circle cx="260" cy="224" r="84" fill="none" stroke="var(--ill-2)" stroke-width="2" stroke-dasharray="2 6"/>
+
+            <!-- network links out to endpoints -->
+            <g stroke="var(--ill-3)" stroke-width="2">
+              <line x1="260" y1="102" x2="260" y2="38"/>
+              <line x1="365" y1="163" x2="430" y2="120"/>
+              <line x1="365" y1="285" x2="440" y2="320"/>
+              <line x1="155" y1="285" x2="86" y2="330"/>
+              <line x1="155" y1="163" x2="92" y2="118"/>
+            </g>
+            <g fill="var(--surface)" stroke="var(--ill-1)" stroke-width="2.5">
+              <rect x="244" y="20" width="32" height="24" rx="5"/>
+              <rect x="420" y="102" width="32" height="24" rx="5"/>
+              <rect x="430" y="306" width="32" height="24" rx="5"/>
+              <rect x="70" y="316" width="32" height="24" rx="5"/>
+              <rect x="76" y="102" width="32" height="24" rx="5"/>
+            </g>
+            <!-- endpoint status dots: verified -->
+            <g fill="var(--secure)">
+              <circle cx="272" cy="24" r="5"/><circle cx="448" cy="106" r="5"/>
+              <circle cx="458" cy="310" r="5"/><circle cx="98" cy="320" r="5"/><circle cx="104" cy="106" r="5"/>
+            </g>
+
+            <!-- core shield -->
+            <path d="M260 158 212 177v34c0 30 20 51 48 61 28-10 48-31 48-61v-34z" fill="var(--ill-1)"/>
+            <path d="M260 158v114c28-10 48-31 48-61v-34z" fill="#000" opacity=".12"/>
+            <path d="m240 216 14 14 28-28" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BLOCK: About
+         ================================================================ -->
+    <section class="block block--alt" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__text reveal">
+          <span class="kicker"><span data-icon="shield"></span>About</span>
+          <h2 id="about-title">A starting point for the next generation of defenders</h2>
+          <p>Getting into cybersecurity can feel like standing in front of a wall of acronyms, certifications and conflicting advice. MinMax Security exists to make that path clearer.</p>
+          <p>The name comes from a simple idea: minimize risk, maximize usability. Good security protects people without getting in their way, and the same goes for learning it.</p>
+          <div class="btn-row" style="margin-top:var(--space-5)">
+            <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+            <a class="btn btn--ghost" data-link="linkedin" href="#" target="_blank" rel="noopener"><span data-icon="linkedin"></span>LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="about__list">
+          <a class="card about__item reveal" href="guides.html">
+            <span class="icon-chip" data-icon="book"></span>
+            <div><h3>Learn the fundamentals</h3><p>Step-by-step guides on defensive security topics, written for beginners.</p></div>
+          </a>
+          <a class="card about__item reveal" href="guides.html">
+            <span class="icon-chip" data-icon="route"></span>
+            <div><h3>Break into the field</h3><p>Realistic advice on roles, certifications and building experience.</p></div>
+          </a>
+          <a class="card about__item reveal" href="contact.html">
+            <span class="icon-chip" data-icon="users"></span>
+            <div><h3>Get mentoring</h3><p>Connect through LinkedIn for one-on-one guidance on your next step.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TEMPLATE PART: footer (filled by assets/js/layout.js) -->
+  <footer data-part="footer"></footer>
+
+  <!-- Order matters: site config → layout → behaviour -->
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

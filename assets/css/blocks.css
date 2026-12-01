@@ -1,0 +1,104 @@
+/* ==========================================================================
+   BLOCKS — one commented section per block, like WordPress block patterns.
+   A page is a stack of <section class="block block--NAME">. To add a block,
+   copy one of the HTML sections and (if it's new) add its styles here.
+   ========================================================================== */
+
+.block { padding-block: var(--space-8); }
+.block--alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+.block__head { max-width: 620px; margin-bottom: var(--space-6); }
+.block__head p { color: var(--text-muted); margin: 0; }
+
+/* ==========================================================================
+   TEMPLATE PART: Site header (rendered by assets/js/layout.js)
+   ========================================================================== */
+.site-header {
+  position: sticky; top: 0; z-index: 50; height: var(--header-h);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.site-header__inner { height: 100%; display: flex; align-items: center; gap: var(--space-5); }
+
+.logo {
+  display: inline-flex; align-items: center; gap: .6rem;
+  font-weight: 700; font-size: 1.08rem; color: var(--text); text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.logo:hover { color: var(--text); }
+.logo__mark { width: 30px; height: 30px; color: var(--primary); }
+.logo__sub { font-weight: 400; color: var(--text-muted); }
+
+.site-nav { margin-left: auto; }
+.site-nav ul { list-style: none; display: flex; gap: .25rem; margin: 0; padding: 0; }
+.site-nav a {
+  display: block; padding: .55rem .85rem; border-radius: var(--radius-sm);
+  font-size: var(--fs-sm); font-weight: 500; color: var(--text-muted); text-decoration: none;
+}
+.site-nav a:hover { color: var(--text); background: var(--bg-alt); }
+.site-nav a[aria-current="page"] { color: var(--primary); background: var(--primary-soft); }
+
+.icon-btn {
+  width: 42px; height: 42px; display: grid; place-items: center; cursor: pointer;
+  background: transparent; color: var(--text-muted);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.icon-btn:hover { color: var(--primary); border-color: var(--primary); }
+.icon-btn svg { width: 20px; height: 20px; }
+.nav-toggle { display: none; }
+
+@media (max-width: 760px) {
+  .nav-toggle { display: grid; }
+  [data-theme-toggle] { margin-left: auto; }
+  .logo__sub { display: none; }
+  .site-nav {
+    position: fixed; inset: var(--header-h) 0 auto 0; margin: 0;
+    background: var(--bg); border-bottom: 1px solid var(--border);
+    padding: var(--space-3) 1.25rem var(--space-5);
+    transform: translateY(-130%); transition: transform .25s ease;
+  }
+  .site-nav[data-open="true"] { transform: translateY(0); }
+  .site-nav ul { flex-direction: column; }
+  .site-nav a { padding: .85rem .75rem; font-size: 1rem; }
+}
+
+/* ==========================================================================
+   BLOCK: Hero (landing intro + illustration)
+   ========================================================================== */
+.block--hero { padding-block: clamp(3rem, 7vw, 6rem); }
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-7); align-items: center; }
+.hero__lead { font-size: var(--fs-lg); color: var(--text-muted); max-width: 40ch; margin-bottom: var(--space-6); }
+.hero__art { aspect-ratio: 1 / 0.86; width: 100%; max-width: 520px; justify-self: end; }
+.hero__art svg { width: 100%; height: 100%; }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; gap: var(--space-6); }
+  .hero__art { justify-self: center; max-width: 400px; order: -1; }
+}
+
+/* Gentle "scan" pulse on the illustration's outer ring */
+.pulse { transform-origin: 260px 224px; animation: pulse 4s ease-out infinite; }
+@keyframes pulse { 0% { transform: scale(.92); opacity: .55; } 100% { transform: scale(1.12); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0; } }
+
+/* ==========================================================================
+   BLOCK: About (what this site is + who it's for)
+   ========================================================================== */
+.about { display: grid; grid-template-columns: 1fr 1.1fr; gap: var(--space-7); align-items: start; }
+.about__text p { color: var(--text-muted); }
+.about__list { display: grid; gap: var(--space-4); }
+.about__item { color: inherit; text-decoration: none; transition: border-color .15s ease; }
+.about__item:hover { color: inherit; border-color: var(--primary); }
+.about__item { display: flex; gap: var(--space-4); align-items: flex-start; }
+.about__item h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+.about__item p { font-size: var(--fs-sm); color: var(--text-muted); margin: 0; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: var(--space-6); } }
+
+/* ==========================================================================
+   TEMPLATE PART: Site footer (rendered by assets/js/layout.js)
+   ========================================================================== */
+.site-footer { border-top: 1px solid var(--border); background: var(--surface); padding-block: var(--space-6); }
+.site-footer__inner { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); align-items: center; justify-content: space-between; }
+.site-footer nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0; padding: 0; }
+.site-footer a { color: var(--text-muted); font-size: var(--fs-sm); text-decoration: none; }
+.site-footer a:hover { color: var(--primary); }
+.site-footer small { color: var(--text-faint); font-size: .85rem; }
