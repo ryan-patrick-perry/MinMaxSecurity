@@ -59,19 +59,37 @@
           </div>
         </div>
 
-        <!-- BADGE SLOTS: 5 slots. Save each image in assets/img/badges/ as badge-1.png ... badge-5.png
-             (or edit the src) and update the alt text with the badge name.
-             Each slot is a 120x120 square; images are scaled to fit without cropping or stretching.
+        <!-- BADGE SLOTS: 5 slots, each a badge image with a caption beneath it.
+             Images live in assets/img/badges/ as badge-1.png ... badge-5.png (or edit the src).
+             To change a badge, replace its image file and edit the caption text and the alt text.
+             Each slot is a 140px square; images are scaled to fit without cropping or stretching.
              Best: square PNG, WebP or SVG with a transparent background, about 400x400px.
-             Remove any <li> you don't need. Empty slots show a dashed placeholder. -->
+             Remove any <li> you don't need. Empty slots show a dashed placeholder.
+             To make a badge link to its verification page, wrap the <div class="badge"> in
+             <a href="https://..." target="_blank" rel="noopener"> ... </a>. -->
         <div class="badges-block">
           <h2>Certifications &amp; badges</h2>
           <ul class="badges">
-            <li class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-1.png" alt="Badge 1 name" onerror="this.remove()"></li>
-            <li class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-2.png" alt="Badge 2 name" onerror="this.remove()"></li>
-            <li class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-3.png" alt="Badge 3 name" onerror="this.remove()"></li>
-            <li class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-4.png" alt="Badge 4 name" onerror="this.remove()"></li>
-            <li class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-5.png" alt="Badge 5 name" onerror="this.remove()"></li>
+            <li class="badge-item">
+              <div class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-1.png" alt="CHFI badge" onerror="this.remove()"></div>
+              <span class="badge__label">CHFI</span>
+            </li>
+            <li class="badge-item">
+              <div class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-2.png" alt="CEH badge" onerror="this.remove()"></div>
+              <span class="badge__label">CEH</span>
+            </li>
+            <li class="badge-item">
+              <div class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-3.png" alt="GSEC badge" onerror="this.remove()"></div>
+              <span class="badge__label">GSEC</span>
+            </li>
+            <li class="badge-item">
+              <div class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-4.png" alt="CHFI Item Writer badge" onerror="this.remove()"></div>
+              <span class="badge__label">CHFI Item Writer</span>
+            </li>
+            <li class="badge-item">
+              <div class="badge"><span data-icon="award"></span><img src="assets/img/badges/badge-5.png" alt="CHFI Scheme Committee badge" onerror="this.remove()"></div>
+              <span class="badge__label">CHFI Scheme Committee</span>
+            </li>
           </ul>
         </div>
 
