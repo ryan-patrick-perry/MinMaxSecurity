@@ -6,7 +6,6 @@ Plain HTML/CSS/JS, no build step. Hosted on Cloudflare Pages, deployed from this
 
 ```
 index.html            Home (landing page: hero + about)
-guides.html           (to build)
 posts.html            (to build)
 resources.html        (to build)
 contact.html          (to build)
@@ -23,11 +22,11 @@ assets/
 
 ## Adding a new page
 
-1. Copy `index.html` to e.g. `guides.html`.
-2. Set `<body data-page="guides">` (matches the `id` in `site.js`, so the menu item is highlighted).
+1. Copy `index.html` to e.g. `resources.html`.
+2. Set `<body data-page="resources">` (matches the `id` in `site.js`, so the menu item is highlighted).
 3. Replace what's inside `<main>` with that page's blocks. Keep the header/footer placeholders and the three scripts.
 
-The menu is already set to Home, Guides, Posts, Resources and Contact. Edit `nav` in `assets/js/site.js` to change it everywhere.
+The menu is already set to Home, Posts, Resources and Contact. Edit `nav` in `assets/js/site.js` to change it everywhere.
 
 ## Blocks
 

@@ -12,7 +12,6 @@ window.SITE = {
 
   nav: [
     { id: "home",      label: "Home",      href: "index.html" },
-    { id: "guides",    label: "Guides",    href: "guides.html" },
     { id: "posts",     label: "Posts",     href: "posts.html" },
     { id: "resources", label: "Resources", href: "resources.html" },
     { id: "contact",   label: "Contact",   href: "contact.html" }

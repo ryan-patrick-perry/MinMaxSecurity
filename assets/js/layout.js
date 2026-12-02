@@ -3,7 +3,7 @@
    Every page includes:
      <header data-part="header"></header>
      <footer data-part="footer"></footer>
-   and sets <body data-page="home|guides|posts|resources|contact"> so the
+   and sets <body data-page="home|posts|resources|contact"> so the
    current menu item is highlighted. Pages in sub-folders also set
    <html data-root="../"> so links resolve.
    ========================================================================== */
