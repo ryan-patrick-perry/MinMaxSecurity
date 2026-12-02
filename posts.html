@@ -43,110 +43,46 @@
     </section>
 
     <!-- ================================================================
-         BLOCK: Post grid
-         HOW TO ADD A POST: copy one <article class="card post-card"> block and edit:
-           - the icon name in data-icon (or swap the <span> for <img src="assets/img/my-cover.jpg" alt="">)
-           - the tag, title link (href), and excerpt
-         The grid is 3 columns on desktop, 2 on tablet, 1 on phone, and new cards flow into new rows.
+         BLOCK: Empty state — delete this section once the first post is added.
          ================================================================ -->
+    <section class="block" id="posts-empty" style="padding-top:var(--space-5)" aria-label="Posts">
+      <div class="container">
+        <div class="empty">
+          <span class="icon-chip" data-icon="book"></span>
+          <p>Posts are coming soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BLOCK: Post grid — TEMPLATE, currently commented out.
+         WHEN YOU ADD THE FIRST POST:
+           1. Delete the "Empty state" section above.
+           2. Uncomment this section (remove the opening and closing comment markers).
+           3. Edit the card, and copy the <article> block for each additional post.
+         STYLE: 3 columns on desktop, 2 on tablet, 1 on phone; new cards flow into new rows.
+         EACH POST LIVES IN ITS OWN FILE: create posts/<post-slug>.html and point the card's
+         title link at it (href="posts/<post-slug>.html"). Icons: see ICONS in assets/js/layout.js.
+         To use a cover image, replace the icon <span> with <img src="assets/img/my-cover.jpg" alt="">.
+
     <section class="block" style="padding-top:var(--space-5)" aria-label="All posts">
       <div class="container">
         <div class="post-grid">
 
           <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="route"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Getting started</span>
-              <h3><a href="#">Getting Started in Cybersecurity: Where to Begin</a></h3>
-              <p>A plain-language tour of the field, the main roles, and a sensible first month of learning.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
             <div class="post-card__thumb" aria-hidden="true"><span data-icon="shieldCheck"></span></div>
             <div class="post-card__body">
-              <span class="tag">Fundamentals</span>
-              <h3><a href="#">Understanding the CIA Triad</a></h3>
-              <p>Confidentiality, integrity and availability, and why every security decision comes back to them.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="award"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Certifications</span>
-              <h3><a href="#">Choosing Your First Security Certification</a></h3>
-              <p>How to match a certification to the role you want instead of collecting them all.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="search"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Blue team</span>
-              <h3><a href="#">Reading Logs Like a Security Analyst</a></h3>
-              <p>What to look for in authentication and network logs, and how to tell noise from a real signal.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="fileText"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Awareness</span>
-              <h3><a href="#">Common Red Flags in Phishing Emails</a></h3>
-              <p>The tells that separate a genuine message from a lure, with examples you can practice on.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="key"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Awareness</span>
-              <h3><a href="#">Why You Should Use a Password Manager</a></h3>
-              <p>How reused passwords become the weakest link, and how a password manager fixes it.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="shield"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Blue team</span>
-              <h3><a href="#">Incident Response Basics</a></h3>
-              <p>The lifecycle of an incident, from preparation to lessons learned, in terms a beginner can follow.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="terminal"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Hands-on</span>
-              <h3><a href="#">Build a Home Lab on a Budget</a></h3>
-              <p>A low-cost setup for practicing real skills safely, without needing a data center.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
-            </div>
-          </article>
-
-          <article class="card post-card">
-            <div class="post-card__thumb" aria-hidden="true"><span data-icon="users"></span></div>
-            <div class="post-card__body">
-              <span class="tag">Career</span>
-              <h3><a href="#">Networking in Security Without the Awkwardness</a></h3>
-              <p>Practical ways to meet people in the field, ask for advice, and find a mentor.</p>
-              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+              <span class="tag">Category</span>
+              <h3><a href="posts/post-slug.html">Post title goes here</a></h3>
+              <p>One or two sentences describing the post.</p>
+              <span class="post-card__more">Read post <span data-icon="arrow"></span></span>
             </div>
           </article>
 
         </div>
-        <p class="sample-note">Sample cards for layout only. Replace the titles and links with your own posts.</p>
       </div>
     </section>
+    -->
 
   </main>
 
