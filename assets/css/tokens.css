@@ -9,7 +9,7 @@
   --primary: #1d5fb8;          /* defender blue: buttons, links */
   --primary-strong: #144a93;   /* hover */
   --primary-soft: #e3edfa;     /* tinted backgrounds */
-  --secure: #138a7e;           /* teal: "protected / verified" accents */
+  --secure: #0e7268;           /* teal: "protected / verified" accents (AA contrast on light) */
   --on-primary: #ffffff;
 
   /* Surfaces (light is default) */

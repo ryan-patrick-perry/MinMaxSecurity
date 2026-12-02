@@ -35,7 +35,7 @@ The menu is already set to Home, Posts, Resources and Contact. Edit `nav` in `as
 - **Add the first post:** in `posts.html`, delete the "Empty state" section and uncomment the "Post grid" template beneath it (instructions are in the comment). Each post gets its own file, `posts/<post-slug>.html`, and the card's title link points to it. Pages in `posts/` need `<html data-root="../">` and `../` before asset paths so the header, footer and styles load. To use a cover image, replace the icon `<span>` with `<img src="assets/img/my-cover.jpg" alt="">` (16:9 works best).
 - **Add more posts later:** copy one `<article class="card post-card">` block and edit the tag, title, link and excerpt.
 - **Headshot:** save a square photo (600x600px or larger) as `assets/img/headshot.jpg`. Other shapes are cropped to a square.
-- **Badges:** save square images (about 400x400px, PNG/WebP/SVG, transparent background) as `assets/img/badges/badge-1.png` to `badge-5.png`, and update each `alt` in `contact.html`. Slots are 120px squares and images are scaled to fit. Delete unused `<li>` slots.
+- **Badges:** save square images (about 400x400px, PNG/WebP/SVG, transparent background) as `assets/img/badges/badge-1.png` to `badge-5.png`, and edit each caption and `alt` in `contact.html`. Slots are 140px squares with a caption beneath, and images are scaled to fit. Delete unused `<li>` slots.
 - **Job title and bio:** edit the marked lines in `contact.html`.
 
 ## Blocks
