@@ -2,7 +2,7 @@
 
 Plain HTML/CSS/JS, no build step. Hosted on Cloudflare Pages, deployed from this GitHub repo.
 
-## Structure
+## Structure Layout
 
 ```
 index.html            Home (landing page: hero + about)
