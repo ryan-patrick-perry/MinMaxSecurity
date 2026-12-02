@@ -1,6 +1,6 @@
 # MinMax Security — static site
 
-Plain HTML/CSS/JS, no build step. Works on GitHub Pages as-is.
+Plain HTML/CSS/JS, no build step. Hosted on Cloudflare Pages, deployed from this GitHub repo.
 
 ## Structure
 
@@ -10,9 +10,7 @@ guides.html           (to build)
 posts.html            (to build)
 resources.html        (to build)
 contact.html          (to build)
-404.html              GitHub Pages not-found page
-CNAME                 Custom domain (www.minmaxsecurity.com)
-.nojekyll             Tells GitHub Pages to serve files as-is
+404.html              Not-found page (served automatically)
 assets/
   css/tokens.css      Colors, fonts, spacing (light + dark themes)
   css/base.css        Reset, type, buttons, cards, grid helpers
@@ -42,11 +40,12 @@ Icons: `<span data-icon="shield"></span>`. The available names are in `layout.js
 
 Edit the colors in `tokens.css`. `:root` is the light theme (default) and `[data-theme="dark"]` is the dark theme.
 
-## Deploy to GitHub Pages
+## Deploy (Cloudflare Pages)
 
-1. Push these files to the root of a repo.
-2. Go to **Settings → Pages**. Under Source choose *Deploy from a branch*, then branch `main`, folder `/ (root)`.
-3. Keep the `CNAME` file. At your DNS provider, point `www` (CNAME record) to `<your-username>.github.io`
-   and add GitHub's A records for the apex domain. Then turn on **Enforce HTTPS**.
+The site deploys from this repo. Every push to `main` updates the live site at https://minmaxsecurity.com.
+Pushes to other branches get their own preview URL and don't affect the live site.
+
+Settings in Cloudflare: framework preset **None**, build command **blank**, output directory **`/`**.
+The custom domain and DNS are managed in the Cloudflare dashboard (no `CNAME` file needed).
 
 Preview locally: run `python3 -m http.server` in this folder, then open http://localhost:8000.
