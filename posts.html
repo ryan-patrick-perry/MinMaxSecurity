@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Posts &amp; Guides — MinMax Security</title>
+  <meta name="description" content="Guides, walkthroughs and career advice for aspiring cybersecurity professionals.">
+
+  <meta property="og:title" content="Posts &amp; Guides — MinMax Security">
+  <meta property="og:description" content="Guides, walkthroughs and career advice for aspiring cybersecurity professionals.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://minmaxsecurity.com/posts.html">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2.5 4.5 7v8.2c0 7.1 4.9 12 11.5 14.3 6.6-2.3 11.5-7.2 11.5-14.3V7z' fill='%231d5fb8'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/blocks.css">
+
+  <script>try{var t=localStorage.getItem("mm-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body data-page="posts">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- TEMPLATE PART: header (filled by assets/js/layout.js) -->
+  <header data-part="header"></header>
+
+  <main id="main">
+
+    <!-- ================================================================
+         BLOCK: Page head
+         ================================================================ -->
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <span class="kicker"><span data-icon="book"></span>Guides &amp; posts</span>
+        <h1 id="page-title">Posts</h1>
+        <p class="page-head__lead">Guides, walkthroughs and career advice for people starting out in security.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BLOCK: Post grid
+         HOW TO ADD A POST: copy one <article class="card post-card"> block and edit:
+           - the icon name in data-icon (or swap the <span> for <img src="assets/img/my-cover.jpg" alt="">)
+           - the tag, title link (href), and excerpt
+         The grid is 3 columns on desktop, 2 on tablet, 1 on phone, and new cards flow into new rows.
+         ================================================================ -->
+    <section class="block" style="padding-top:var(--space-5)" aria-label="All posts">
+      <div class="container">
+        <div class="post-grid">
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="route"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Getting started</span>
+              <h3><a href="#">Getting Started in Cybersecurity: Where to Begin</a></h3>
+              <p>A plain-language tour of the field, the main roles, and a sensible first month of learning.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="shieldCheck"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Fundamentals</span>
+              <h3><a href="#">Understanding the CIA Triad</a></h3>
+              <p>Confidentiality, integrity and availability, and why every security decision comes back to them.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="award"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Certifications</span>
+              <h3><a href="#">Choosing Your First Security Certification</a></h3>
+              <p>How to match a certification to the role you want instead of collecting them all.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="search"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Blue team</span>
+              <h3><a href="#">Reading Logs Like a Security Analyst</a></h3>
+              <p>What to look for in authentication and network logs, and how to tell noise from a real signal.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="fileText"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Awareness</span>
+              <h3><a href="#">Common Red Flags in Phishing Emails</a></h3>
+              <p>The tells that separate a genuine message from a lure, with examples you can practice on.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="key"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Awareness</span>
+              <h3><a href="#">Why You Should Use a Password Manager</a></h3>
+              <p>How reused passwords become the weakest link, and how a password manager fixes it.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="shield"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Blue team</span>
+              <h3><a href="#">Incident Response Basics</a></h3>
+              <p>The lifecycle of an incident, from preparation to lessons learned, in terms a beginner can follow.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="terminal"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Hands-on</span>
+              <h3><a href="#">Build a Home Lab on a Budget</a></h3>
+              <p>A low-cost setup for practicing real skills safely, without needing a data center.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+          <article class="card post-card">
+            <div class="post-card__thumb" aria-hidden="true"><span data-icon="users"></span></div>
+            <div class="post-card__body">
+              <span class="tag">Career</span>
+              <h3><a href="#">Networking in Security Without the Awkwardness</a></h3>
+              <p>Practical ways to meet people in the field, ask for advice, and find a mentor.</p>
+              <span class="post-card__more">Read guide <span data-icon="arrow"></span></span>
+            </div>
+          </article>
+
+        </div>
+        <p class="sample-note">Sample cards for layout only. Replace the titles and links with your own posts.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TEMPLATE PART: footer (filled by assets/js/layout.js) -->
+  <footer data-part="footer"></footer>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

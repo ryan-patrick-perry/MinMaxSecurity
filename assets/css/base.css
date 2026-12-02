@@ -89,6 +89,13 @@ code { font-family: var(--font-mono); font-size: .92em; }
 }
 .card p:last-child { margin-bottom: 0; }
 
+/* ---- Tag (small category pill) ---- */
+.tag {
+  display: inline-block; font-size: .78rem; font-weight: 600;
+  padding: .2rem .65rem; border-radius: 999px;
+  background: var(--primary-soft); color: var(--primary);
+}
+
 /* ---- Icon chip ---- */
 .icon-chip {
   width: 44px; height: 44px; border-radius: 10px; flex: none;

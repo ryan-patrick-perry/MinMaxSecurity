@@ -6,9 +6,9 @@ Plain HTML/CSS/JS, no build step. Hosted on Cloudflare Pages, deployed from this
 
 ```
 index.html            Home (landing page: hero + about)
-posts.html            (to build)
-resources.html        (to build)
-contact.html          (to build)
+posts.html            Posts & guides (3x3 card grid, sample cards)
+resources.html        Resources (empty shell for now)
+contact.html          About me: headshot, bio, 5 badge slots, LinkedIn badge
 404.html              Not-found page (served automatically)
 assets/
   css/tokens.css      Colors, fonts, spacing (light + dark themes)
@@ -17,7 +17,8 @@ assets/
   js/site.js          Site name, LinkedIn link, navigation menu
   js/layout.js        Shared header + footer and the icon set
   js/main.js          Theme toggle, mobile menu, small behaviours
-  img/                Your images
+  img/headshot.jpg    Your photo for contact.html (add this file)
+  img/badges/         badge-1.png ... badge-5.png for contact.html (add these files)
 ```
 
 ## Adding a new page
@@ -27,6 +28,13 @@ assets/
 3. Replace what's inside `<main>` with that page's blocks. Keep the header/footer placeholders and the three scripts.
 
 The menu is already set to Home, Posts, Resources and Contact. Edit `nav` in `assets/js/site.js` to change it everywhere.
+
+## Common edits
+
+- **Add a post card:** in `posts.html`, copy one `<article class="card post-card">` block and edit the tag, title, link and excerpt. To use a cover image, replace the icon `<span>` with `<img src="assets/img/my-cover.jpg" alt="">` (16:9 works best).
+- **Headshot:** save a square photo (600x600px or larger) as `assets/img/headshot.jpg`. Other shapes are cropped to a square.
+- **Badges:** save square images (about 400x400px, PNG/WebP/SVG, transparent background) as `assets/img/badges/badge-1.png` to `badge-5.png`, and update each `alt` in `contact.html`. Slots are 120px squares and images are scaled to fit. Delete unused `<li>` slots.
+- **Job title and bio:** edit the marked lines in `contact.html`.
 
 ## Blocks
 

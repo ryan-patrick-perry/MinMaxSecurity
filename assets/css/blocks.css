@@ -94,6 +94,93 @@
 @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: var(--space-6); } }
 
 /* ==========================================================================
+   BLOCK: Page head (title strip at the top of inner pages)
+   ========================================================================== */
+.page-head { padding-block: clamp(2.5rem, 6vw, 4.5rem) var(--space-6); }
+.page-head__lead { font-size: var(--fs-lg); color: var(--text-muted); max-width: 52ch; margin: 0; }
+
+/* ==========================================================================
+   BLOCK: Post grid (posts.html) — 3 columns on desktop, 2 on tablet, 1 on phone.
+   Add a card by copying one <article class="card post-card"> block.
+   ========================================================================== */
+.post-grid { display: grid; gap: var(--space-5); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .post-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.post-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; position: relative; transition: border-color .15s ease; }
+.post-card:hover, .post-card:focus-within { border-color: var(--primary); }
+.post-card__thumb {
+  aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden;
+  background: linear-gradient(135deg, var(--primary-soft), var(--ill-bg)); color: var(--primary);
+  border-bottom: 1px solid var(--border);
+}
+.post-card__thumb svg { width: 44px; height: 44px; opacity: .85; }
+.post-card__thumb img { width: 100%; height: 100%; object-fit: cover; }   /* use an <img> instead of the icon for real covers */
+.post-card__body { padding: var(--space-5); display: flex; flex-direction: column; gap: var(--space-3); flex: 1; }
+.post-card h3 { font-size: 1.12rem; margin: 0; }
+.post-card h3 a { color: var(--text); text-decoration: none; }
+.post-card h3 a::after { content: ""; position: absolute; inset: 0; }   /* makes the whole card clickable */
+.post-card h3 a:hover { color: var(--primary); }
+.post-card p { font-size: var(--fs-sm); color: var(--text-muted); margin: 0; flex: 1; }
+.post-card__more { display: inline-flex; align-items: center; gap: .35rem; font-size: var(--fs-sm); font-weight: 600; color: var(--primary); }
+.post-card__more svg { width: 16px; height: 16px; }
+.sample-note { margin-top: var(--space-5); font-size: .85rem; color: var(--text-faint); }
+
+/* ==========================================================================
+   BLOCK: Empty state (placeholder pages)
+   ========================================================================== */
+.empty { text-align: center; padding: var(--space-7) var(--space-5); border: 1px dashed var(--border); border-radius: var(--radius); color: var(--text-muted); }
+.empty .icon-chip { margin: 0 auto var(--space-4); }
+.empty p { margin: 0; }
+
+/* ==========================================================================
+   BLOCK: Profile (contact.html) — headshot left, info right, badges beneath
+   ========================================================================== */
+.profile { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: var(--space-7); align-items: center; }
+.profile__photo {
+  position: relative; aspect-ratio: 1; border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--border); background: linear-gradient(135deg, var(--primary-soft), var(--ill-bg));
+  display: grid; place-items: center; box-shadow: var(--shadow);
+  font-size: 3.2rem; font-weight: 600; color: var(--primary);
+}
+.profile__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.profile__title { font-size: var(--fs-lg); color: var(--secure); font-weight: 600; margin-bottom: var(--space-4); }
+.profile__bio p { color: var(--text-muted); }
+@media (max-width: 760px) {
+  .profile { grid-template-columns: 1fr; gap: var(--space-5); }
+  .profile__photo { max-width: 240px; }
+}
+
+/* Badge slots: each slot is a fixed square; images are scaled to fit (never cropped or stretched). */
+.badges-block { margin-top: var(--space-7); padding-top: var(--space-6); border-top: 1px solid var(--border); }
+.badges-block h2 { font-size: 1.1rem; margin-bottom: var(--space-4); }
+.badges { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.badge {
+  position: relative; width: 120px; height: 120px; border-radius: var(--radius);
+  background: var(--surface); border: 1px dashed var(--border);
+  display: grid; place-items: center; color: var(--text-faint);
+}
+.badge svg { width: 28px; height: 28px; }
+.badge img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 10px; background: var(--surface); border-radius: inherit; }
+@media (max-width: 600px) { .badge { width: calc((100% - 2 * var(--space-4)) / 3); height: auto; aspect-ratio: 1; } }
+
+/* LinkedIn badge (contact.html) */
+.li-badge {
+  display: inline-flex; align-items: center; gap: var(--space-4); text-align: left;
+  padding: var(--space-4) var(--space-5) var(--space-4) var(--space-4);
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); color: var(--text); text-decoration: none;
+  transition: border-color .15s ease;
+}
+.li-badge:hover { border-color: #0a66c2; color: var(--text); }
+.li-badge__logo { width: 48px; height: 48px; border-radius: 10px; background: #0a66c2; color: #fff; display: grid; place-items: center; flex: none; }
+.li-badge__logo svg { width: 26px; height: 26px; }
+.li-badge strong { display: block; line-height: 1.25; }
+.li-badge small { color: var(--text-muted); font-size: var(--fs-sm); }
+.connect { text-align: center; }
+.connect p { color: var(--text-muted); max-width: 46ch; margin: 0 auto var(--space-5); }
+
+/* ==========================================================================
    TEMPLATE PART: Site footer (rendered by assets/js/layout.js)
    ========================================================================== */
 .site-footer { border-top: 1px solid var(--border); background: var(--surface); padding-block: var(--space-6); }
